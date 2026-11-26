@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galerie Foto - Tehnologii Web</title>
+
+    <link rel="stylesheet" href="{% static 'CSS/galerie.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/cursor.css' %}">
+</head>
+
+<body>
+
+    <div id="cursor"></div>
+
+    <header>
+        <h1>Galerie Foto</h1>
+        <p>Comunitatea de Tehnologii Web</p>
+    </header>
+
+    <main>
+
+        <section class="gallery-container">
+
+            <h2>Galeria noastră</h2>
+
+            <p>
+                Descoperă imaginile din galeria noastră.
+                Imaginile se schimbă automat la fiecare 3 secunde.
+            </p>
+
+            <div class="gallery">
+
+                <img
+                    id="galleryImage"
+                    src="https://picsum.photos/id/10/800/500"
+                    alt="Imagine din galerie"
+                >
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <a href="{% url 'home' %}">
+            Înapoi la Acasă
+        </a>
+
+    </footer>
+
+    <script src="{% static 'JS/cursor.js' %}"></script>
+    <script src="{% static 'JS/galerie.js' %}"></script>
+
+</body>
+
+</html>

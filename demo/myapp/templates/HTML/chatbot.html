@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChatBot - Tehnologii Web</title>
+
+    <link rel="stylesheet" href="{% static 'CSS/chatbot_style.css' %}">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <h1>Comunitatea de Tehnologii Web 2025</h1>
+
+        <nav>
+            <a href="{% url 'home' %}">Acasă</a>
+            <a href="{% url 'home' %}#tehnologii">Tehnologii</a>
+            <a href="{% url 'home' %}#facultati">Facultăți</a>
+            <a href="{% url 'chatbot' %}" class="active">ChatBot</a>
+            <a href="{% url 'login' %}">Logout</a>
+        </nav>
+
+    </header>
+
+
+    <main class="chatbot-page">
+
+        <section class="chatbot-container">
+
+            <div class="chatbot-header">
+                <h2>ChatBot</h2>
+                <p>Asistentul comunității de Tehnologii Web</p>
+            </div>
+
+
+            <div class="chat-messages" id="chatMessages">
+
+                <div class="message bot-message">
+                    <p>
+                        Bună! Sunt ChatBot. Cu ce te pot ajuta?
+                    </p>
+                </div>
+
+            </div>
+
+
+            <form class="chat-input-area" id="chatForm">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Scrie un mesaj..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">
+                    Trimite
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+
+        <p>© 2025 Comunitatea de Tehnologii Web</p>
+
+        <p>
+            Universitatea de Vest din Timișoara |
+            Facultatea de Informatică
+        </p>
+
+    </footer>
+
+
+    <script src="{% static 'JS/chatbot_js.js' %}"></script>
+
+</body>
+
+</html>

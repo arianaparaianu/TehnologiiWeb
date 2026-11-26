@@ -1,0 +1,18 @@
+
+body {
+    cursor: none;
+}
+
+#cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: red;
+    box-shadow: 0 0 15px red;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 99999;
+}

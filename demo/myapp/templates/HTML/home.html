@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Comunitatea de Tehnologii Web 2025</title>
+
+    <link rel="stylesheet" href="{% static 'CSS/home_style.css' %}">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <h1>Comunitatea de Tehnologii Web 2025</h1>
+
+        <nav>
+            <a href="{% url 'home' %}">Acasă</a>
+            <a href="#tehnologii">Tehnologii</a>
+            <a href="{% url 'universities' %}">Universități</a>
+            <a href="{% url 'galerie' %}">Galerie Foto</a>
+            <a href="{% url 'chatbot' %}">ChatBot</a>
+            <a href="{% url 'login' %}">Logout</a>
+        </nav>
+
+    </header>
+
+    <main class="main-content">
+
+        <section class="cards">
+
+            <!-- CARD UNIVERSITATI -->
+
+            <article class="card" id="facultati">
+
+                <h2>Lista de universități</h2>
+
+                <p>
+                    Aici veți găsi informații despre
+                    universitățile din România,
+                    inclusiv numele și site-urile acestora.
+                </p>
+
+                <a href="{% url 'universities' %}" class="card-button">
+                    Vezi mai mult
+                </a>
+
+            </article>
+
+            <!-- CARD TEHNOLOGII -->
+
+            <article class="card" id="tehnologii">
+
+                <h2>Tehnologii relevante</h2>
+
+                <p>
+                    Descoperă cele mai noi tehnologii web și framework-uri
+                    folosite în industrie și în educație.
+                </p>
+
+                <a href="#" class="card-button">
+                    Vezi mai mult
+                </a>
+
+            </article>
+
+            <!-- CARD GALERIE -->
+
+            <article class="card" id="galerie">
+
+                <h2>Galerie Foto</h2>
+
+                <p>
+                    Explorează galeria noastră foto,
+                    cu imagini care se schimbă automat
+                    și animații realizate cu TypeScript.
+                </p>
+
+                <a href="{% url 'galerie' %}" class="card-button">
+                    Vezi mai mult
+                </a>
+
+            </article>
+
+            <!-- CARD CHATBOT -->
+
+            <article class="card" id="chatbot">
+
+                <h2>ChatBot</h2>
+
+                <p>
+                    Interacționează cu ChatBot-ul nostru
+                    pentru a primi răspunsuri rapide.
+                </p>
+
+                <a href="{% url 'chatbot' %}" class="card-button">
+                    Vezi mai mult
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <p>© 2025 Comunitatea de Tehnologii Web</p>
+
+        <p>
+            Universitatea de Vest din Timișoara |
+            Facultatea de Informatică
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
