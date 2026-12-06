@@ -20,3 +20,6 @@ def galerie(request):
 
 def universities(request):
     return render(request, "HTML/universities.html")
+    
+def library(request):
+    return render(request, "HTML/library.html")

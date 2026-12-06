@@ -1,0 +1,77 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca Open Library</title>
+
+    <link rel="stylesheet" href="{% static 'CSS/library_style.css' %}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Biblioteca Open Library</h1>
+        <p>Descoperă cărți și autori din întreaga lume.</p>
+    </header>
+
+    <main>
+
+        <nav>
+            <a href="{% url 'home' %}" class="back-button">
+                ← Înapoi la Acasă
+            </a>
+
+            <a href="{% url 'universities' %}" class="back-button">
+                Universități
+            </a>
+
+            <a href="{% url 'galerie' %}" class="back-button">
+                Galerie Foto
+            </a>
+
+            <a href="{% url 'chatbot' %}" class="back-button">
+                ChatBot
+            </a>
+        </nav>
+
+        <section class="search-section">
+
+            <h2>Caută o carte</h2>
+
+            <form id="searchForm">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Introdu titlul sau autorul..."
+                    required
+                >
+
+                <button type="submit">
+                    Caută
+                </button>
+
+            </form>
+
+        </section>
+
+        <div id="status"></div>
+
+        <section id="bookResults" class="book-grid"></section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Comunitatea de Tehnologii Web</p>
+        <p>Date furnizate de Open Library API</p>
+    </footer>
+
+    <script src="{% static 'JS/library.js' %}"></script>
+
+</body>
+
+</html>

@@ -22,11 +22,11 @@
             <a href="{% url 'home' %}#tehnologii">Tehnologii</a>
             <a href="{% url 'home' %}#facultati">Facultăți</a>
             <a href="{% url 'chatbot' %}" class="active">ChatBot</a>
+            <a href="{% url 'library' %}">Bibliotecă digitală</a>
             <a href="{% url 'login' %}">Logout</a>
         </nav>
 
     </header>
-
 
     <main class="chatbot-page">
 
@@ -37,7 +37,6 @@
                 <p>Asistentul comunității de Tehnologii Web</p>
             </div>
 
-
             <div class="chat-messages" id="chatMessages">
 
                 <div class="message bot-message">
@@ -47,7 +46,6 @@
                 </div>
 
             </div>
-
 
             <form class="chat-input-area" id="chatForm">
 
@@ -69,7 +67,6 @@
 
     </main>
 
-
     <footer class="site-footer">
 
         <p>© 2025 Comunitatea de Tehnologii Web</p>
@@ -80,7 +77,6 @@
         </p>
 
     </footer>
-
 
     <script src="{% static 'JS/chatbot_js.js' %}"></script>
 

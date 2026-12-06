@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #26343e;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #30414c;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid #3b7fc4;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+}
+
+header p {
+    color: #b9c4cb;
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    flex: 1;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.back-button {
+    display: inline-block;
+    color: #70b5ff;
+    text-decoration: none;
+    margin-bottom: 0;
+}
+
+nav .back-button:not(:last-child) {
+    border-right: 1px solid #899ba8;
+    padding-right: 15px;
+}
+
+.back-button:hover {
+    text-decoration: underline;
+}
+
+.search-section {
+    background-color: #30414c;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.search-section h2 {
+    margin-top: 0;
+}
+
+#searchForm {
+    display: flex;
+    gap: 12px;
+}
+
+#searchInput {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #536772;
+    border-radius: 6px;
+    background-color: #26343e;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #3b7fc4;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #3b7fc4;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #326eaa;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#status {
+    min-height: 24px;
+    margin: 20px 0;
+    color: #b9c4cb;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #30414c;
+    padding: 20px;
+    border: 1px solid #536772;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 140px;
+    height: 210px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 15px 0 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #b9c4cb;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: #30414c;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #b9c4cb;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    #searchForm {
+        flex-direction: column;
+    }
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+}

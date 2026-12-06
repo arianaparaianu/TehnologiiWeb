@@ -23,6 +23,7 @@
             <a href="{% url 'universities' %}">Universități</a>
             <a href="{% url 'galerie' %}">Galerie Foto</a>
             <a href="{% url 'chatbot' %}">ChatBot</a>
+            <a href="{% url 'library' %}">Bibliotecă</a>
             <a href="{% url 'login' %}">Logout</a>
         </nav>
 
@@ -31,8 +32,6 @@
     <main class="main-content">
 
         <section class="cards">
-
-            <!-- CARD UNIVERSITATI -->
 
             <article class="card" id="facultati">
 
@@ -50,8 +49,6 @@
 
             </article>
 
-            <!-- CARD TEHNOLOGII -->
-
             <article class="card" id="tehnologii">
 
                 <h2>Tehnologii relevante</h2>
@@ -66,8 +63,6 @@
                 </a>
 
             </article>
-
-            <!-- CARD GALERIE -->
 
             <article class="card" id="galerie">
 
@@ -85,8 +80,6 @@
 
             </article>
 
-            <!-- CARD CHATBOT -->
-
             <article class="card" id="chatbot">
 
                 <h2>ChatBot</h2>
@@ -97,6 +90,22 @@
                 </p>
 
                 <a href="{% url 'chatbot' %}" class="card-button">
+                    Vezi mai mult
+                </a>
+
+            </article>
+
+            <article class="card" id="library">
+
+                <h2>Bibliotecă digitală</h2>
+
+                <p>
+                    Descoperă cărți și resurse educaționale
+                    din întreaga lume, folosind serviciul
+                    Open Library API.
+                </p>
+
+                <a href="{% url 'library' %}" class="card-button">
                     Vezi mai mult
                 </a>
 
